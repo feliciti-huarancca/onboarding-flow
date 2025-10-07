@@ -1,0 +1,27 @@
+//
+//  ContentView.swift
+//  OnboardingFlow
+//
+//  Created by CWIOnRamp on 2/21/25.
+//
+
+import SwiftUI
+
+let gradientColors: [Color] = [.gradientTop, .gradientButtom]
+
+struct ContentView: View {
+    var body: some View {
+        TabView {
+            WelcomePage()
+            FeaturesPage()
+        }
+        .background(Gradient(colors: gradientColors))
+        .tabViewStyle(.page)
+        .foregroundStyle(.white)
+        
+    }
+}
+
+#Preview {
+    ContentView()
+}
